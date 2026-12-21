@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mathpix · OpenAI 论文翻译"
+  short_description: "Mathpix 论文识别、Sol 与 Terra 分档翻译及 TeX Live 排版核查"
+  default_prompt: "使用 $mathpix-codex-paper-translation 按默认分档把这篇论文译成中文，裁切原图，按原文版式编译，核对缩写首现和每页排版。"
